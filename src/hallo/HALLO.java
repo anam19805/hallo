@@ -16,6 +16,7 @@ public class HALLO {
     public static void main(String[] args) {
         // TODO code application logic here
         System.out.println("HALLO WORLD");
+        System.out.println("TAMBAH BARIS KE DUA");
     }
     
 }
